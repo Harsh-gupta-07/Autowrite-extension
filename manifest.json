@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Typer",
+  "version": "1.1",
+  "description": "Automatically types text stored from the popup.",
+  "permissions": ["storage", "scripting", "activeTab", "commands"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "type-text": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Type saved text"
+    }
+  }
+}
