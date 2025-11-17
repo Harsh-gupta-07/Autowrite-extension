@@ -4,6 +4,7 @@ chrome.storage.sync.get("autoText", ({ autoText }) => {
     return;
   }
 
+  // --- Remove ALL starting spaces/tabs from every line ---
   function removeAllIndentation(text) {
     return text
       .split("\n")
